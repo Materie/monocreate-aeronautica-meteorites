@@ -1,0 +1,22 @@
+{
+  "authorship": "Portable packaging/docs/tests locally authored with AI assistance, 2026-11-24; local LICENSE scope.",
+  "baseline_artifact": "monocreate-meteorites-1.0.1.jar",
+  "baseline_sha256": "d0fcdece1e7816df24635a1e5cf55ebf511bee2cca05ae7a245f8a86c3bb58f9",
+  "scope": "Existing production Java and nonclass runtime payload unchanged. Generated local outputs are now editable preferred source. Existing notices retain their scoped grants.",
+  "upstream_resources": "No newly copied upstream resource bodies.",
+  "baseline_entry_sha256": {
+    "META-INF/MANIFEST.MF": "172b7aa6ab69ed805e5a9b5bbdbc6e770091086734509d44117852fc10592f6b",
+    "META-INF/LICENSE": "763f217b09e23c53843f71546a257984754f2ca7b901974fb2d1f9b91c722fba",
+    "META-INF/PROVENANCE.md": "7bc225c2c58bd412656b02998d23e9bcefb9f95ddff8d961ba3d00db8528e6dc",
+    "local/monocreate/meteorites/MeteorConfig.class": "1a2b1c507f096d43193fa0e7e274e2e6776a1fb762e44a593d136751c866c6fd",
+    "local/monocreate/meteorites/MeteorPolicy$Site.class": "29dbcf15072c176bbfb7093ca8a918db83205ec63bfcacd41589e395b643a54b",
+    "local/monocreate/meteorites/MeteorPolicy.class": "e0846d1783b44f5fdd0512e76135df9499afd0b6f23e4f36b6061f1dfea9476f",
+    "local/monocreate/meteorites/ZonedMeteorites.class": "73f6d3650787ff00547313f65380fc3bd965517a562149b731d0f479ad41c972",
+    "local/monocreate/meteorites/mixin/ChunkGeneratorMixin.class": "10d2d0731f17ce10f16524cd8a5ea713bc5412e071b4c7b19f2743f5587cfe3a",
+    "local/monocreate/meteorites/mixin/MeteoritePiecesAccess.class": "85043197877111e50fc7ab496e99b19cb471f23a34af31e6d1836ee517eaf676",
+    "local/monocreate/meteorites/mixin/StructureManagerAccess.class": "a78f381491abe1b03c2b46ee26ee2d0ce28b60d2d2125b933b7f0e4cecba9e40",
+    "local/monocreate/meteorites/mixin/StructureSetMixin.class": "1ce7528b666e9fe108d8fd50ef7f6a8a8f1bef952159e2f1ef12bf3171a74585",
+    "monocreate-meteorites.mixins.json": "65efb083e7767103564768651c68b7b5625db65f1ca15127a6dad6a5fc7f3136",
+    "META-INF/neoforge.mods.toml": "19e16a1b1fbc40c787f003cf4484e245f272de17bda18d0e998f293d347b0c5a"
+  }
+}

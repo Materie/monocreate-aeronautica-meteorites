@@ -1,0 +1,15 @@
+{
+  "authorship": "Original local Materie packaging/text with AI assistance",
+  "canonical_stem": "monocreate-aeronautica-meteorites-1.0.1",
+  "canonical_title": "MonoCreate Aeronautica Meteorites",
+  "date": "2026-11-30",
+  "installed": false,
+  "license_scope": "Existing local LICENSE scope; retained file-specific upstream notices control",
+  "parent_archives": {
+    "monocreate-meteorites-1.0.1-source.zip": "bab0b3dcfc05ff6c3022dcc14e1f705704a4ed381f53e7a0de055ec8ec5c035d",
+    "monocreate-meteorites-1.0.1.jar": "d3490bb14c2e114a6aa370b2cbf8c5bf8c358f946c473ec6f982b79ac7c54712"
+  },
+  "published": false,
+  "runtime_acceptance": "NOT TESTED ON THESE BYTES",
+  "scope": "Packaging/display/source curation only; not a gameplay or dependency change"
+}

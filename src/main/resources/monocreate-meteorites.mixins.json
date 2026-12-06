@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "local.monocreate.meteorites.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["StructureManagerAccess", "MeteoritePiecesAccess", "StructureSetMixin", "ChunkGeneratorMixin"],
+  "injectors": {"defaultRequire": 1}
+}

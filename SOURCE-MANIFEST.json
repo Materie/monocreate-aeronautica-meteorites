@@ -1,0 +1,93 @@
+{
+  "contracts": {
+    "appeng.worldgen.meteorite.MeteoriteStructure": [
+      "generatePieces(",
+      "(Lnet/minecraft/world/level/levelgen/structure/pieces/StructurePiecesBuilder;Lnet/minecraft/world/level/levelgen/structure/Structure$GenerationContext;)V"
+    ],
+    "net.minecraft.world.level.StructureManager": [
+      "net.minecraft.world.level.LevelAccessor level;"
+    ],
+    "net.minecraft.world.level.chunk.ChunkGenerator": [
+      "(Lnet/minecraft/core/RegistryAccess;Lnet/minecraft/world/level/chunk/ChunkGeneratorStructureState;Lnet/minecraft/world/level/StructureManager;Lnet/minecraft/world/level/chunk/ChunkAccess;Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplateManager;)V",
+      "(Lnet/minecraft/world/level/levelgen/structure/StructureSet$StructureSelectionEntry;Lnet/minecraft/world/level/StructureManager;Lnet/minecraft/core/RegistryAccess;Lnet/minecraft/world/level/levelgen/RandomState;Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplateManager;JLnet/minecraft/world/level/chunk/ChunkAccess;Lnet/minecraft/world/level/ChunkPos;Lnet/minecraft/core/SectionPos;)Z"
+    ],
+    "net.minecraft.world.level.levelgen.structure.StructureSet": [
+      "(Ljava/util/List;Lnet/minecraft/world/level/levelgen/structure/placement/StructurePlacement;)V"
+    ]
+  },
+  "java_files": [
+    "src/main/java/local/monocreate/meteorites/MeteorConfig.java",
+    "src/main/java/local/monocreate/meteorites/MeteorPolicy.java",
+    "src/main/java/local/monocreate/meteorites/ZonedMeteorites.java",
+    "src/main/java/local/monocreate/meteorites/mixin/ChunkGeneratorMixin.java",
+    "src/main/java/local/monocreate/meteorites/mixin/MeteoritePiecesAccess.java",
+    "src/main/java/local/monocreate/meteorites/mixin/StructureManagerAccess.java",
+    "src/main/java/local/monocreate/meteorites/mixin/StructureSetMixin.java"
+  ],
+  "java_tests": [
+    {
+      "args": [
+        "{output}"
+      ],
+      "main": "MeteorPolicyTest",
+      "sources": [
+        "tests/MeteorPolicyTest.java"
+      ]
+    }
+  ],
+  "name": "monocreate-aeronautica-meteorites-1.0.1",
+  "resources": [
+    {
+      "archive": "META-INF/MANIFEST.MF",
+      "sha256": "172b7aa6ab69ed805e5a9b5bbdbc6e770091086734509d44117852fc10592f6b",
+      "source": "src/main/resources/META-INF/MANIFEST.MF"
+    },
+    {
+      "archive": "META-INF/LICENSE",
+      "sha256": "763f217b09e23c53843f71546a257984754f2ca7b901974fb2d1f9b91c722fba",
+      "source": "LICENSE"
+    },
+    {
+      "archive": "META-INF/PROVENANCE.md",
+      "sha256": "7bc225c2c58bd412656b02998d23e9bcefb9f95ddff8d961ba3d00db8528e6dc",
+      "source": "PROVENANCE.md"
+    },
+    {
+      "archive": "monocreate-meteorites.mixins.json",
+      "sha256": "65efb083e7767103564768651c68b7b5625db65f1ca15127a6dad6a5fc7f3136",
+      "source": "src/main/resources/monocreate-meteorites.mixins.json"
+    },
+    {
+      "archive": "META-INF/neoforge.mods.toml",
+      "sha256": "d1ac5f0acaf8634c70d6fa9598a9016ca44498ff4fc7909e0dbfcc1aeb91d821",
+      "source": "src/main/resources/META-INF/neoforge.mods.toml"
+    },
+    {
+      "archive": "META-INF/PACKAGING-PROVENANCE.json",
+      "sha256": "a483165b7517fa17f2d462a2e54488d469f85eb0f35da0a1de9f29f59acde575",
+      "source": "PACKAGING-PROVENANCE.json"
+    }
+  ],
+  "source_files": [
+    "BUILD-DEPENDENCIES.json",
+    "EXPORT-PROVENANCE.json",
+    "LICENSE",
+    "PROVENANCE.md",
+    "README.md",
+    "SOURCE-MANIFEST.json",
+    "build.py",
+    "src/main/java/local/monocreate/meteorites/MeteorConfig.java",
+    "src/main/java/local/monocreate/meteorites/MeteorPolicy.java",
+    "src/main/java/local/monocreate/meteorites/ZonedMeteorites.java",
+    "src/main/java/local/monocreate/meteorites/mixin/ChunkGeneratorMixin.java",
+    "src/main/java/local/monocreate/meteorites/mixin/MeteoritePiecesAccess.java",
+    "src/main/java/local/monocreate/meteorites/mixin/StructureManagerAccess.java",
+    "src/main/java/local/monocreate/meteorites/mixin/StructureSetMixin.java",
+    "src/main/resources/META-INF/MANIFEST.MF",
+    "src/main/resources/META-INF/neoforge.mods.toml",
+    "src/main/resources/monocreate-meteorites.mixins.json",
+    "test_portable.py",
+    "tests/MeteorPolicyTest.java",
+    "PACKAGING-PROVENANCE.json"
+  ]
+}

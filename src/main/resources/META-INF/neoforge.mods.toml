@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="monocreate_meteorites"
+version="1.0.1"
+displayName="MonoCreate Aeronautica Meteorites"
+description='''Seed-derived introductory AE2 meteorite, buffered safe-zone exclusion, and configurable outer density.'''
+
+[[mixins]]
+config="monocreate-meteorites.mixins.json"
+
+[[dependencies.monocreate_meteorites]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.265]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.monocreate_meteorites]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.monocreate_meteorites]]
+modId="ae2"
+type="required"
+versionRange="[19.2.18]"
+ordering="AFTER"
+side="BOTH"
