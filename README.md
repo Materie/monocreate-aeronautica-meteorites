@@ -1,7 +1,7 @@
 # MonoCreate Aeronautica Meteorites — staged candidate
 
 Local candidate only; not installed, published or runtime-accepted.
-Production Java and runtime payload preserve the reviewed monocreate-aeronautica-meteorites-1.0.1 stage.
+Production Java and runtime payload preserve the reviewed monocreate-aeronautica-meteorites-1.0.2 stage.
 This source uses editable resource files, including formerly generated local metadata
 and policy outputs. It does not need private audit snapshots or an instance layout.
 
@@ -46,10 +46,21 @@ Those checks, installation and any publication require separate explicit scope.
 
 ## Canonical packaging
 
-Canonical build stem: `monocreate-aeronautica-meteorites-1.0.1`. Display/packaging only; runtime IDs,
+Canonical build stem: `monocreate-aeronautica-meteorites-1.0.2`. Display/packaging only; runtime IDs,
 namespaces, dependency pins, saved data and gameplay are preserved.
 Output must be empty; both binary/data downloads and matching source
 must retain all scoped licenses/notices. PACKAGING-PROVENANCE.json records
 parent hashes. Historical export records describe parents, not current hashes.
 Source-only build/test instructions above use external dependencies only.
 No publication, installation or runtime acceptance is implied.
+
+
+## Loader declaration repair — 1.0.2
+
+Original Materie/AI-assisted metadata/documentation change, 2026-12-06, scoped MIT.
+NeoForge requirement is now `[21.1.265,21.1.266]`, not an unbounded future-version claim.
+Gameplay Java and functional resources are unchanged. The build remains pinned to
+the retained NeoForge 265 compile inputs; broader declaration is NOT runtime proof.
+Keep existing licenses/notices and distribute this exact matching preferred source.
+Outputs: `monocreate-aeronautica-meteorites-1.0.2.jar` and `monocreate-aeronautica-meteorites-1.0.2-source.zip`.
+Actual full-pack 266 startup/gameplay acceptance is still pending.

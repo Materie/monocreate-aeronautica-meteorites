@@ -35,7 +35,7 @@
       ]
     }
   ],
-  "name": "monocreate-aeronautica-meteorites-1.0.1",
+  "name": "monocreate-aeronautica-meteorites-1.0.2",
   "resources": [
     {
       "archive": "META-INF/MANIFEST.MF",
@@ -59,12 +59,12 @@
     },
     {
       "archive": "META-INF/neoforge.mods.toml",
-      "sha256": "d1ac5f0acaf8634c70d6fa9598a9016ca44498ff4fc7909e0dbfcc1aeb91d821",
+      "sha256": "4e45c8f0163740a7b093e87a5af8ed8cb603b0cd3d1ba280a30d8fe63bf35608",
       "source": "src/main/resources/META-INF/neoforge.mods.toml"
     },
     {
       "archive": "META-INF/PACKAGING-PROVENANCE.json",
-      "sha256": "a483165b7517fa17f2d462a2e54488d469f85eb0f35da0a1de9f29f59acde575",
+      "sha256": "e318b32227351eaa843cc5c7fff61703d5c103230212f843eab0b8cdae5c2866",
       "source": "PACKAGING-PROVENANCE.json"
     }
   ],

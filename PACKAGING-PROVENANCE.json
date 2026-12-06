@@ -11,5 +11,17 @@
   },
   "published": false,
   "runtime_acceptance": "NOT TESTED ON THESE BYTES",
-  "scope": "Packaging/display/source curation only; not a gameplay or dependency change"
+  "scope": "Packaging/display/source curation only; not a gameplay or dependency change",
+  "bounded_loader_declaration_fix": {
+    "date": "2026-12-06",
+    "authorship": "Original Materie/AI-assisted packaging metadata; scoped MIT",
+    "parent_version": "1.0.1",
+    "version": "1.0.2",
+    "parent_runtime_sha256": "ac2c1fe10f7f81a42fc5374c5b37217dfe3c32acb7e9de000211b55e4626dccb",
+    "parent_source_sha256": "fb3479b6f52744a8d023d7218c763dae980f10788b1026656c5af17d7ae9a027",
+    "before": "[21.1.265]",
+    "after": "[21.1.265,21.1.266]",
+    "scope": "Loader declaration and public component version only; Java and gameplay resources unchanged. Runtime 266 acceptance pending.",
+    "licenses": "Existing scoped licenses/notices/matching source retained; no new upstream copying or grant"
+  }
 }

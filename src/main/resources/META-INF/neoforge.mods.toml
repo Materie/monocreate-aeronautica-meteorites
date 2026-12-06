@@ -4,7 +4,7 @@ license="MIT"
 
 [[mods]]
 modId="monocreate_meteorites"
-version="1.0.1"
+version="1.0.2"
 displayName="MonoCreate Aeronautica Meteorites"
 description='''Seed-derived introductory AE2 meteorite, buffered safe-zone exclusion, and configurable outer density.'''
 
@@ -14,7 +14,7 @@ config="monocreate-meteorites.mixins.json"
 [[dependencies.monocreate_meteorites]]
 modId="neoforge"
 type="required"
-versionRange="[21.1.265]"
+versionRange="[21.1.265,21.1.266]"
 ordering="NONE"
 side="BOTH"
 
